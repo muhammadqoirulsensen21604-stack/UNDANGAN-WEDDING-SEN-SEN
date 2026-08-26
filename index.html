@@ -1,0 +1,1390 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Undangan Pernikahan Ahmad & Siti</title>
+
+    <meta name="description" content="Undangan Pernikahan Muhammad Qoirul Sen Sen & calon jodoh">
+    <meta property="og:title" content="Undangan Pernikahan Muhammad Qoirul Sen Sen & calon jodoh">
+    <meta property="og:description" content="Kami mengundang teman teman untuk hadir di hari bahagia kami.">
+    <meta property="og:type" content="website">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Georgia, "Times New Roman", serif;
+            background: #f7f2eb;
+            color: #4b4038;
+            line-height: 1.7;
+        }
+
+        button,
+        a {
+            font-family: inherit;
+        }
+
+        /* =========================
+           OPENING
+        ========================= */
+
+        .opening {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            background:
+                linear-gradient(
+                    rgba(45, 36, 30, .65),
+                    rgba(45, 36, 30, .75)
+                ),
+                url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=80")
+                center/cover;
+            transition: opacity .8s ease, visibility .8s ease;
+        }
+
+        .opening.hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .opening-content {
+            padding: 30px;
+        }
+
+        .opening-small {
+            font-size: 15px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .opening h1 {
+            font-size: clamp(45px, 9vw, 90px);
+            font-weight: normal;
+            line-height: 1.1;
+        }
+
+        .opening p {
+            margin: 20px 0 30px;
+            font-size: 17px;
+        }
+
+        .open-button {
+            border: none;
+            background: #c19a6b;
+            color: white;
+            padding: 14px 30px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: .3s;
+        }
+
+        .open-button:hover {
+            background: #a98257;
+            transform: translateY(-2px);
+        }
+
+        /* =========================
+           GENERAL
+        ========================= */
+
+        section {
+            padding: 80px 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-title span {
+            display: block;
+            font-size: 14px;
+            letter-spacing: 3px;
+            color: #b1875c;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        .section-title h2 {
+            font-size: 38px;
+            font-weight: normal;
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        /* =========================
+           HERO
+        ========================= */
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+
+            background:
+                linear-gradient(
+                    rgba(55, 42, 32, .45),
+                    rgba(55, 42, 32, .60)
+                ),
+                url("https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1800&q=85")
+                center/cover fixed;
+        }
+
+        .hero-content {
+            max-width: 850px;
+        }
+
+        .hero .small {
+            font-size: 15px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            font-size: clamp(55px, 10vw, 100px);
+            font-weight: normal;
+            line-height: 1.05;
+            margin: 20px 0;
+        }
+
+        .hero .date {
+            font-size: 21px;
+        }
+
+        /* =========================
+           QUOTE
+        ========================= */
+
+        .quote {
+            background: #eee5da;
+        }
+
+        .quote p {
+            max-width: 750px;
+            margin: auto;
+            text-align: center;
+            font-size: 22px;
+            font-style: italic;
+        }
+
+        /* =========================
+           COUPLE
+        ========================= */
+
+        .couple {
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .person {
+            text-align: center;
+        }
+
+        .person img {
+            width: 190px;
+            height: 190px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-bottom: 20px;
+            border: 7px solid #eee5da;
+            box-shadow: 0 5px 20px rgba(0,0,0,.12);
+        }
+
+        .person h3 {
+            font-size: 28px;
+            font-weight: normal;
+            color: #765d49;
+        }
+
+        .person p {
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            color: #766b62;
+        }
+
+        .and {
+            font-size: 45px;
+            color: #b1875c;
+        }
+
+        /* =========================
+           COUNTDOWN
+        ========================= */
+
+        .countdown-section {
+            background: #5d4b3d;
+            color: white;
+        }
+
+        .countdown {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            max-width: 700px;
+            margin: auto;
+            gap: 15px;
+        }
+
+        .count-box {
+            text-align: center;
+            padding: 20px 10px;
+            border: 1px solid rgba(255,255,255,.3);
+            border-radius: 10px;
+        }
+
+        .count-box strong {
+            display: block;
+            font-size: 38px;
+            font-weight: normal;
+        }
+
+        .count-box span {
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* =========================
+           EVENT
+        ========================= */
+
+        .events {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .event-card {
+            background: white;
+            padding: 40px 30px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,.06);
+        }
+
+        .event-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .event-card h3 {
+            font-size: 27px;
+            font-weight: normal;
+            color: #765d49;
+            margin-bottom: 15px;
+        }
+
+        .event-card p {
+            margin-bottom: 5px;
+        }
+
+        .map-button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            color: white;
+            background: #b1875c;
+        }
+
+        /* =========================
+           GALLERY
+        ========================= */
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: .3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.02);
+        }
+
+        /* =========================
+           STORY
+        ========================= */
+
+        .story {
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .story-item {
+            padding: 25px;
+            margin-bottom: 20px;
+            background: white;
+            border-left: 4px solid #b1875c;
+            border-radius: 5px;
+        }
+
+        .story-item h3 {
+            color: #765d49;
+            margin-bottom: 8px;
+        }
+
+        /* =========================
+           RSVP
+        ========================= */
+
+        .rsvp {
+            background: #eee5da;
+        }
+
+        .rsvp-box {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,.06);
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 7px;
+            font-size: 14px;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #ddd;
+            border-radius: 7px;
+            font-family: Arial, sans-serif;
+            font-size: 15px;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .submit-button {
+            width: 100%;
+            border: none;
+            padding: 14px;
+            background: #5d4b3d;
+            color: white;
+            border-radius: 7px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .submit-button:hover {
+            background: #47382e;
+        }
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            text-align: center;
+            padding: 50px 20px;
+            background: #3d3028;
+            color: white;
+        }
+
+        footer h2 {
+            font-size: 35px;
+            font-weight: normal;
+            margin-bottom: 10px;
+        }
+
+        /* =========================
+           MUSIC
+        ========================= */
+
+        .music-button {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            z-index: 1000;
+            width: 50px;
+            height: 50px;
+            border: none;
+            border-radius: 50%;
+            background: #b1875c;
+            color: white;
+            cursor: pointer;
+            font-size: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,.2);
+        }
+
+        /* =========================
+           RESPONSIVE
+        ========================= */
+
+        @media (max-width: 700px) {
+
+            section {
+                padding: 60px 18px;
+            }
+
+            .couple {
+                grid-template-columns: 1fr;
+            }
+
+            .and {
+                margin: -10px 0;
+            }
+
+            .events {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .gallery img {
+                height: 200px;
+            }
+
+            .countdown {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .person img {
+                width: 160px;
+                height: 160px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ==========================================
+         HALAMAN PEMBUKA
+    =========================================== -->
+
+    <div class="opening" id="opening">
+
+        <div class="opening-content">
+
+            <div class="opening-small">
+                The Wedding Of
+            </div>
+
+            <h1>
+                SEN SEN & CALON JODOH
+            </h1>
+
+            <p>
+                Kepada Yth.<br>
+                Teman Teman/Saudara/i
+            </p>
+
+            <button class="open-button" onclick="openInvitation()">
+                💌 Buka Undangan
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ==========================================
+         AUDIO
+    =========================================== -->
+
+    <audio id="weddingMusic" loop>
+        <source
+            src="https://cdn.pixabay.com/audio/2022/03/15/audio_c8c8a73467.mp3"
+            type="audio/mpeg">
+    </audio>
+
+
+    <!-- ==========================================
+         HERO
+    =========================================== -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <div class="small">
+                The Wedding Of
+            </div>
+
+            <h1>
+                SEN SEN<br>
+                &<br>
+                CALON JODOH
+            </h1>
+
+            <div class="date">
+                21 JUNI 2030
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         QUOTE
+    =========================================== -->
+
+    <section class="quote">
+
+        <div class="container">
+
+            <p>
+                "Dan di antara tanda-tanda kekuasaan-Nya ialah
+                Dia menciptakan untukmu pasangan hidup dari
+                jenismu sendiri supaya kamu merasa tenteram
+                di sisinya."
+            </p>
+
+            <p style="margin-top:15px;">
+                — QS. Ar-Rum: 21
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         MEMPELAI
+    =========================================== -->
+
+    <section>
+
+        <div class="container">
+
+            <div class="section-title">
+                <span>Mempelai</span>
+                <h2>Assalamu'alaikum</h2>
+            </div>
+
+            <p class="center" style="max-width:700px;margin:0 auto 50px;">
+                Dengan memohon rahmat dan ridho Allah SWT,
+                kami bermaksud menyelenggarakan pernikahan
+                putra-putri kami.
+            </p>
+
+            <div class="couple">
+
+                <div class="person">
+
+                    <img
+                        src="assets/WhatsApp Image 2026-08-26 at 23.34.15.jpeg"
+                        alt="Mempelai pria">
+
+                    <h3>
+                        MUHAMMAD QOIRULSEN SEN
+                    </h3>
+
+                    <p>
+                        Putra dari<br>
+                        Bapak K<br>
+                        & Ibu S
+                    </p>
+
+                </div>
+
+
+                <div class="and">
+                    &
+                </div>
+
+
+                <div class="person">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=500&q=80"
+                        alt="Mempelai wanita">
+
+                    <h3>
+                        CALON JODOH
+                    </h3>
+
+                    <p>
+                        Putri dari<br>
+                        Bapak MISTERI<br>
+                        & Ibu MISTERI
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         COUNTDOWN
+    =========================================== -->
+
+    <section class="countdown-section">
+
+        <div class="container">
+
+            <div class="section-title">
+                <span style="color:#e2c6a2;">
+                    Menuju Hari Bahagia
+                </span>
+
+                <h2>
+                    Save The Date
+                </h2>
+            </div>
+
+
+            <div class="countdown">
+
+                <div class="count-box">
+                    <strong id="days">0</strong>
+                    <span>Hari</span>
+                </div>
+
+                <div class="count-box">
+                    <strong id="hours">0</strong>
+                    <span>Jam</span>
+                </div>
+
+                <div class="count-box">
+                    <strong id="minutes">0</strong>
+                    <span>Menit</span>
+                </div>
+
+                <div class="count-box">
+                    <strong id="seconds">0</strong>
+                    <span>Detik</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         ACARA
+    =========================================== -->
+
+    <section>
+
+        <div class="container">
+
+            <div class="section-title">
+                <span>Waktu & Tempat</span>
+                <h2>Acara Pernikahan</h2>
+            </div>
+
+
+            <div class="events">
+
+                <div class="event-card">
+
+                    <div class="event-icon">
+                        🕌
+                    </div>
+
+                    <h3>
+                        Akad Nikah
+                    </h3>
+
+                    <p>
+                        Minggu, 20 Desember 2030
+                    </p>
+
+                    <p>
+                        09.00 - 10.00 WIB
+                    </p>
+
+                    <br>
+
+                    <p>
+                        DSN. JEBLOKAN DS. BAKULAN RT/005 RW/002 KEC. TEMAYANG KAB. BOJONEGORO
+                    </p>
+
+                    <p>
+                        Jl. KRAVYAK GEMILANG
+                    </p>
+
+                    <a
+                        class="map-button"
+                        href="https://maps.app.goo.gl/QVMTEaGREnioyuLv6?g_st=aw"
+                        target="_blank">
+                        📍 Buka Google Maps
+                    </a>
+
+                </div>
+
+
+                <div class="event-card">
+
+                    <div class="event-icon">
+                        💍
+                    </div>
+
+                    <h3>
+                        Resepsi
+                    </h3>
+
+                    <p>
+                        Minggu, 20 Desember 2030
+                    </p>
+
+                    <p>
+                        11.00 - 14.00 WIB
+                    </p>
+
+                    <br>
+
+                    <p>
+                        DSN. JEBLOKAN DS. BAKULAN RT/005 RW/002 KEC. TEMAYANG KAB. BOJONEGORO
+                    </p>
+
+                    <p>
+                        Jl. KRAVYAK GEMILANG
+                    </p>
+
+                    <a
+                        class="map-button"
+                        href="https://maps.app.goo.gl/QVMTEaGREnioyuLv6?g_st=aw"
+                        target="_blank">
+                        📍 Buka Google Maps
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         GALERI
+    =========================================== -->
+
+    <section>
+
+        <div class="container">
+
+            <div class="section-title">
+                <span>Galeri</span>
+                <h2>Momen Bahagia</h2>
+            </div>
+
+
+            <div class="gallery">
+
+                <img
+                    src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80"
+                    alt="Foto pernikahan">
+
+                <img
+                    src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80"
+                    alt="Foto pasangan">
+
+                <img
+                    src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=800&q=80"
+                    alt="Foto wedding">
+
+                <img
+                    src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=800&q=80"
+                    alt="Foto wedding">
+
+                <img
+                    src="https://images.unsplash.com/photo-1544078751-58fee2d8a03b?auto=format&fit=crop&w=800&q=80"
+                    alt="Foto pasangan">
+
+                <img
+                    src="https://images.unsplash.com/photo-1518621736915-f3b1c41bfd00?auto=format&fit=crop&w=800&q=80"
+                    alt="Foto pernikahan">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         CERITA
+    =========================================== -->
+
+    <section>
+
+        <div class="container">
+
+            <div class="section-title">
+                <span>Kisah Kami</span>
+                <h2>Our Story</h2>
+            </div>
+
+
+            <div class="story">
+
+                <div class="story-item">
+
+                    <h3>
+                        2022 — Pertama Bertemu
+                    </h3>
+
+                    <p>
+                        Berawal dari sebuah pertemuan sederhana,
+                        tanpa kami sangka menjadi awal dari perjalanan
+                        panjang yang indah.
+                    </p>
+
+                </div>
+
+
+                <div class="story-item">
+
+                    <h3>
+                        2024 — Menjalin Komitmen
+                    </h3>
+
+                    <p>
+                        Setelah melewati berbagai cerita bersama,
+                        kami memutuskan untuk melangkah ke jenjang
+                        yang lebih serius.
+                    </p>
+
+                </div>
+
+
+                <div class="story-item">
+
+                    <h3>
+                        2026 — Hari Bahagia
+                    </h3>
+
+                    <p>
+                        InsyaAllah, kami akan mengikat janji suci
+                        pernikahan dan memulai kehidupan baru bersama.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         RSVP
+    =========================================== -->
+
+    <section class="rsvp">
+
+        <div class="container">
+
+            <div class="section-title">
+
+                <span>Konfirmasi Kehadiran</span>
+
+                <h2>
+                    RSVP
+                </h2>
+
+            </div>
+
+
+            <div class="rsvp-box">
+
+                <form id="rsvpForm">
+
+                    <div class="form-group">
+
+                        <label>
+                            Nama
+                        </label>
+
+                        <input
+                            type="text"
+                            id="guestName"
+                            placeholder="Nama Anda"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Kehadiran
+                        </label>
+
+                        <select id="attendance" required>
+
+                            <option value="">
+                                Pilih konfirmasi
+                            </option>
+
+                            <option value="Hadir">
+                                Saya akan hadir
+                            </option>
+
+                            <option value="Tidak Hadir">
+                                Maaf, saya tidak dapat hadir
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Jumlah Tamu
+                        </label>
+
+                        <select id="guestCount">
+
+                            <option value="1">
+                                1 Orang
+                            </option>
+
+                            <option value="2">
+                                2 Orang
+                            </option>
+
+                            <option value="3">
+                                3 Orang
+                            </option>
+
+                            <option value="4">
+                                4 Orang
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Ucapan / Doa
+                        </label>
+
+                        <textarea
+                            id="message"
+                            placeholder="Tuliskan ucapan untuk kedua mempelai..."></textarea>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="submit-button">
+
+                        💬 Kirim RSVP via WhatsApp
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         FOOTER
+    =========================================== -->
+
+    <footer>
+
+        <h2>
+            Ahmad & Siti
+        </h2>
+
+        <p>
+            Terima kasih atas doa dan kehadiran Anda.
+        </p>
+
+        <p style="margin-top:20px;">
+            © 2026
+        </p>
+
+    </footer>
+
+
+    <!-- ==========================================
+         MUSIC BUTTON
+    =========================================== -->
+
+    <button
+        class="music-button"
+        id="musicButton"
+        onclick="toggleMusic()">
+
+        🎵
+
+    </button>
+
+
+    <!-- ==========================================
+         JAVASCRIPT
+    =========================================== -->
+
+    <script>
+
+        /*
+        ==========================================
+        KONFIGURASI
+        ==========================================
+        */
+
+        const weddingDate =
+    new Date("2030-12-30T09:00:00").getTime();
+
+// ========================================
+// RSVP GOOGLE SHEETS
+// ========================================
+
+const RSVP_URL =
+    "https://script.google.com/macros/s/AKfycbyj3KZ5gcX_HSUbs1CLM-1W8t-FXiTbMX5DWYwIxdfQR3u8-p4RU36BO9mBX6uoleeEzg/exec";
+
+    // ========================================
+// NOMOR WHATSAPP
+// ========================================
+
+const WHATSAPP_NUMBER =
+    "628884865571";
+        /*
+        ==========================================
+        BUKA UNDANGAN
+        ==========================================
+        */
+
+        function openInvitation() {
+
+            document
+                .getElementById("opening")
+                .classList.add("hidden");
+
+            const music =
+                document.getElementById("weddingMusic");
+
+            music.play().catch(() => {});
+
+        }
+
+
+        /*
+        ==========================================
+        COUNTDOWN
+        ==========================================
+        */
+
+        function updateCountdown() {
+
+            const now = new Date().getTime();
+
+            const distance =
+                weddingDate - now;
+
+
+            if (distance <= 0) {
+
+                document.getElementById("days").innerText = "0";
+                document.getElementById("hours").innerText = "0";
+                document.getElementById("minutes").innerText = "0";
+                document.getElementById("seconds").innerText = "0";
+
+                return;
+            }
+
+
+            const days =
+                Math.floor(
+                    distance /
+                    (1000 * 60 * 60 * 24)
+                );
+
+
+            const hours =
+                Math.floor(
+                    (distance %
+                    (1000 * 60 * 60 * 24)) /
+                    (1000 * 60 * 60)
+                );
+
+
+            const minutes =
+                Math.floor(
+                    (distance %
+                    (1000 * 60 * 60)) /
+                    (1000 * 60)
+                );
+
+
+            const seconds =
+                Math.floor(
+                    (distance %
+                    (1000 * 60)) /
+                    1000
+                );
+
+
+            document.getElementById("days").innerText =
+                days;
+
+            document.getElementById("hours").innerText =
+                hours;
+
+            document.getElementById("minutes").innerText =
+                minutes;
+
+            document.getElementById("seconds").innerText =
+                seconds;
+        }
+
+
+        updateCountdown();
+
+        setInterval(updateCountdown, 1000);
+
+
+        /*
+        ==========================================
+        MUSIC
+        ==========================================
+        */
+
+        let musicPlaying = false;
+
+
+        function toggleMusic() {
+
+            const music =
+                document.getElementById("weddingMusic");
+
+            const button =
+                document.getElementById("musicButton");
+
+
+            if (musicPlaying) {
+
+                music.pause();
+
+                button.innerText = "🔇";
+
+                musicPlaying = false;
+
+            } else {
+
+                music.play().catch(() => {});
+
+                button.innerText = "🎵";
+
+                musicPlaying = true;
+
+            }
+
+        }
+
+
+    /*
+==========================================
+RSVP GOOGLE SHEETS + WHATSAPP
+==========================================
+*/
+
+document
+    .getElementById("rsvpForm")
+    .addEventListener("submit", async function(event) {
+
+        event.preventDefault();
+
+
+        // ========================================
+        // AMBIL DATA DARI FORM
+        // ========================================
+
+        const name =
+            document
+                .getElementById("guestName")
+                .value
+                .trim();
+
+        const attendance =
+            document
+                .getElementById("attendance")
+                .value;
+
+        const guestCount =
+            document
+                .getElementById("guestCount")
+                .value;
+
+        const message =
+            document
+                .getElementById("message")
+                .value
+                .trim();
+
+
+        // ========================================
+        // DATA UNTUK GOOGLE SHEETS
+        // ========================================
+
+        const data = {
+
+            nama: name,
+
+            kehadiran: attendance,
+
+            jumlahTamu: guestCount,
+
+            ucapan: message
+
+        };
+
+
+        // ========================================
+        // SIMPAN KE GOOGLE SHEETS
+        // ========================================
+
+        try {
+
+            await fetch(
+                RSVP_URL,
+                {
+                    method: "POST",
+
+                    mode: "no-cors",
+
+                    headers: {
+                        "Content-Type":
+                            "text/plain;charset=utf-8"
+                    },
+
+                    body:
+                        JSON.stringify(data)
+                }
+            );
+
+        } catch (error) {
+
+            console.error(
+                "Google Sheets Error:",
+                error
+            );
+
+        }
+
+
+        // ========================================
+        // BUAT PESAN WHATSAPP
+        // ========================================
+
+        const text =
+`Assalamu'alaikum.
+
+Saya ingin mengonfirmasi kehadiran untuk pernikahan Ahmad & Siti.
+
+Nama:
+${name}
+
+Kehadiran:
+${attendance}
+
+Jumlah tamu:
+${guestCount}
+
+Ucapan:
+${message}
+
+Terima kasih.`;
+
+
+        // ========================================
+        // BUAT LINK WHATSAPP
+        // ========================================
+
+        const whatsappURL =
+            "https://wa.me/" +
+            WHATSAPP_NUMBER +
+            "?text=" +
+            encodeURIComponent(text);
+
+
+        // ========================================
+        // BUKA WHATSAPP
+        // ========================================
+
+        window.open(
+            whatsappURL,
+            "_blank"
+        );
+
+
+        // ========================================
+        // KOSONGKAN FORM
+        // ========================================
+
+        document
+            .getElementById("rsvpForm")
+            .reset();
+
+    });
+
+    </script>
+
+</body>
+</html>
